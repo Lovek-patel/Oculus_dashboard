@@ -1,34 +1,6 @@
 {
-  "generated_at": "2026-12-02T03:38:23.985Z",
+  "generated_at": "2026-12-03T03:10:55.536Z",
   "events": [
-    {
-      "title": "Office",
-      "start": "2026-11-30T00:00:00",
-      "end": "2026-12-01T23:59:59",
-      "allDay": true,
-      "location": null
-    },
-    {
-      "title": "Dinner",
-      "start": "2026-11-30T19:00:00-05:00",
-      "end": "2026-11-30T20:00:00-05:00",
-      "allDay": false,
-      "location": null
-    },
-    {
-      "title": "Bed Time Routine",
-      "start": "2026-11-30T20:45:00-05:00",
-      "end": "2026-11-30T21:30:00-05:00",
-      "allDay": false,
-      "location": "Woodbridge, 431 Riverside Dr, New York, NY 10025, USA"
-    },
-    {
-      "title": "Sleep",
-      "start": "2026-11-30T21:30:00-05:00",
-      "end": "2026-12-01T05:30:00-05:00",
-      "allDay": false,
-      "location": "Woodbridge, 431 Riverside Dr, New York, NY 10025, USA"
-    },
     {
       "title": "Office",
       "start": "2026-12-01T00:00:00",
@@ -37,58 +9,9 @@
       "location": null
     },
     {
-      "title": "Get Ready",
-      "start": "2026-12-01T05:30:00-05:00",
-      "end": "2026-12-01T05:45:00-05:00",
-      "allDay": false,
-      "location": "431 Riverside Dr, New York, NY 10025"
-    },
-    {
-      "title": "Gym",
-      "start": "2026-12-01T05:45:00-05:00",
-      "end": "2026-12-01T07:30:00-05:00",
-      "allDay": false,
-      "location": "Dodge Physical Fitness Center, 3030 Broadway, New York, NY 10027, USA"
-    },
-    {
-      "title": "Run",
-      "start": "2026-12-01T07:30:00-05:00",
-      "end": "2026-12-01T08:30:00-05:00",
-      "allDay": false,
-      "location": "Riverside Park, R25M+R3, New York, NY 10025, USA"
-    },
-    {
-      "title": "Breakfast",
-      "start": "2026-12-01T08:30:00-05:00",
-      "end": "2026-12-01T09:00:00-05:00",
-      "allDay": false,
-      "location": null
-    },
-    {
-      "title": "Get Ready",
-      "start": "2026-12-01T09:00:00-05:00",
-      "end": "2026-12-01T09:45:00-05:00",
-      "allDay": false,
-      "location": null
-    },
-    {
-      "title": "Classes",
-      "start": "2026-12-01T09:45:00-05:00",
-      "end": "2026-12-01T11:45:00-05:00",
-      "allDay": false,
-      "location": null
-    },
-    {
-      "title": "Lunch",
-      "start": "2026-12-01T11:45:00-05:00",
-      "end": "2026-12-01T12:45:00-05:00",
-      "allDay": false,
-      "location": null
-    },
-    {
       "title": "Classes",
       "start": "2026-12-01T12:45:00-05:00",
-      "end": "2026-12-01T18:45:00-05:00",
+      "end": "2026-12-01T20:00:00-05:00",
       "allDay": false,
       "location": null
     },
@@ -250,6 +173,97 @@
       "title": "Classes",
       "start": "2026-12-03T12:45:00-05:00",
       "end": "2026-12-03T16:15:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "Bed Time Routine",
+      "start": "2026-12-03T20:45:00-05:00",
+      "end": "2026-12-03T21:30:00-05:00",
+      "allDay": false,
+      "location": "Woodbridge, 431 Riverside Dr, New York, NY 10025, USA"
+    },
+    {
+      "title": "Sleep",
+      "start": "2026-12-03T21:30:00-05:00",
+      "end": "2026-12-04T05:30:00-05:00",
+      "allDay": false,
+      "location": "Woodbridge, 431 Riverside Dr, New York, NY 10025, USA"
+    },
+    {
+      "title": "Office",
+      "start": "2026-12-04T00:00:00",
+      "end": "2026-12-05T23:59:59",
+      "allDay": true,
+      "location": null
+    },
+    {
+      "title": "Get Ready",
+      "start": "2026-12-04T05:30:00-05:00",
+      "end": "2026-12-04T05:45:00-05:00",
+      "allDay": false,
+      "location": "431 Riverside Dr, New York, NY 10025"
+    },
+    {
+      "title": "Gym",
+      "start": "2026-12-04T05:45:00-05:00",
+      "end": "2026-12-04T07:30:00-05:00",
+      "allDay": false,
+      "location": "Dodge Physical Fitness Center, 3030 Broadway, New York, NY 10027, USA"
+    },
+    {
+      "title": "Get Ready",
+      "start": "2026-12-04T07:30:00-05:00",
+      "end": "2026-12-04T08:15:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "Commute to lab",
+      "start": "2026-12-04T08:15:00-05:00",
+      "end": "2026-12-04T09:00:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "Sugahara Lab",
+      "start": "2026-12-04T09:00:00-05:00",
+      "end": "2026-12-04T11:45:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "CMI Weekly Chair Meetings",
+      "start": "2026-12-04T11:00:00-05:00",
+      "end": "2026-12-04T12:00:00-05:00",
+      "allDay": false,
+      "location": "Lerner 510K"
+    },
+    {
+      "title": "Lunch",
+      "start": "2026-12-04T11:45:00-05:00",
+      "end": "2026-12-04T12:45:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "Sugahara Lab",
+      "start": "2026-12-04T12:45:00-05:00",
+      "end": "2026-12-04T17:00:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "RBS - OH",
+      "start": "2026-12-04T16:00:00-05:00",
+      "end": "2026-12-04T17:00:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "Commute to Campus",
+      "start": "2026-12-04T17:00:00-05:00",
+      "end": "2026-12-04T18:00:00-05:00",
       "allDay": false,
       "location": null
     }
