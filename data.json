@@ -1,95 +1,11 @@
 {
-  "generated_at": "2026-12-04T21:53:32.563Z",
+  "generated_at": "2026-12-05T03:26:02.350Z",
   "events": [
-    {
-      "title": "Office",
-      "start": "2026-12-02T00:00:00",
-      "end": "2026-12-03T23:59:59",
-      "allDay": true,
-      "location": null
-    },
-    {
-      "title": "Dinner",
-      "start": "2026-12-02T19:00:00-05:00",
-      "end": "2026-12-02T20:00:00-05:00",
-      "allDay": false,
-      "location": null
-    },
-    {
-      "title": "Bed Time Routine",
-      "start": "2026-12-02T20:45:00-05:00",
-      "end": "2026-12-02T21:30:00-05:00",
-      "allDay": false,
-      "location": "Woodbridge, 431 Riverside Dr, New York, NY 10025, USA"
-    },
-    {
-      "title": "Sleep",
-      "start": "2026-12-02T21:30:00-05:00",
-      "end": "2026-12-03T05:30:00-05:00",
-      "allDay": false,
-      "location": "Woodbridge, 431 Riverside Dr, New York, NY 10025, USA"
-    },
     {
       "title": "Office",
       "start": "2026-12-03T00:00:00",
       "end": "2026-12-04T23:59:59",
       "allDay": true,
-      "location": null
-    },
-    {
-      "title": "Get Ready",
-      "start": "2026-12-03T05:30:00-05:00",
-      "end": "2026-12-03T08:30:00-05:00",
-      "allDay": false,
-      "location": "431 Riverside Dr, New York, NY 10025"
-    },
-    {
-      "title": "Breakfast",
-      "start": "2026-12-03T08:30:00-05:00",
-      "end": "2026-12-03T09:00:00-05:00",
-      "allDay": false,
-      "location": null
-    },
-    {
-      "title": "Get Ready",
-      "start": "2026-12-03T09:00:00-05:00",
-      "end": "2026-12-03T09:45:00-05:00",
-      "allDay": false,
-      "location": null
-    },
-    {
-      "title": "Classes",
-      "start": "2026-12-03T09:45:00-05:00",
-      "end": "2026-12-03T11:45:00-05:00",
-      "allDay": false,
-      "location": null
-    },
-    {
-      "title": "Lunch",
-      "start": "2026-12-03T11:45:00-05:00",
-      "end": "2026-12-03T12:45:00-05:00",
-      "allDay": false,
-      "location": null
-    },
-    {
-      "title": "Classes",
-      "start": "2026-12-03T12:45:00-05:00",
-      "end": "2026-12-03T16:15:00-05:00",
-      "allDay": false,
-      "location": null
-    },
-    {
-      "title": "Gym",
-      "start": "2026-12-03T16:15:00-05:00",
-      "end": "2026-12-03T18:00:00-05:00",
-      "allDay": false,
-      "location": "Dodge Physical Fitness Center, 3030 Broadway, New York, NY 10027, USA"
-    },
-    {
-      "title": "Dinner",
-      "start": "2026-12-03T18:00:00-05:00",
-      "end": "2026-12-03T19:00:00-05:00",
-      "allDay": false,
       "location": null
     },
     {
@@ -268,6 +184,13 @@
       "location": null
     },
     {
+      "title": "CMI Check-In (Morgan Eun Min Lee)",
+      "start": "2026-12-05T09:15:00-05:00",
+      "end": "2026-12-05T09:30:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
       "title": "Art Humanities: Contemporary Themes and final project",
       "start": "2026-12-05T09:30:00-05:00",
       "end": "2026-12-05T11:15:00-05:00",
@@ -306,6 +229,111 @@
       "title": "MyoLink: liner pattern and CAD",
       "start": "2026-12-05T17:00:00-05:00",
       "end": "2026-12-05T18:40:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "Dinner",
+      "start": "2026-12-05T19:00:00-05:00",
+      "end": "2026-12-05T20:00:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "Bed Time Routine",
+      "start": "2026-12-05T20:45:00-05:00",
+      "end": "2026-12-05T21:30:00-05:00",
+      "allDay": false,
+      "location": "Woodbridge, 431 Riverside Dr, New York, NY 10025, USA"
+    },
+    {
+      "title": "Sleep",
+      "start": "2026-12-05T21:30:00-05:00",
+      "end": "2026-12-06T05:30:00-05:00",
+      "allDay": false,
+      "location": "Woodbridge, 431 Riverside Dr, New York, NY 10025, USA"
+    },
+    {
+      "title": "Home",
+      "start": "2026-12-06T00:00:00",
+      "end": "2026-12-07T23:59:59",
+      "allDay": true,
+      "location": null
+    },
+    {
+      "title": "Get Ready",
+      "start": "2026-12-06T05:30:00-05:00",
+      "end": "2026-12-06T05:45:00-05:00",
+      "allDay": false,
+      "location": "431 Riverside Dr, New York, NY 10025"
+    },
+    {
+      "title": "MyoLink: write the final report",
+      "start": "2026-12-06T06:00:00-05:00",
+      "end": "2026-12-06T07:45:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "Gym",
+      "start": "2026-12-06T08:00:00-05:00",
+      "end": "2026-12-06T09:30:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "Run",
+      "start": "2026-12-06T09:30:00-05:00",
+      "end": "2026-12-06T10:30:00-05:00",
+      "allDay": false,
+      "location": "Riverside Park, R25M+R3, New York, NY 10025, USA"
+    },
+    {
+      "title": "Lab on a Chip: finalize slides",
+      "start": "2026-12-06T10:45:00-05:00",
+      "end": "2026-12-06T11:40:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "Lunch",
+      "start": "2026-12-06T11:45:00-05:00",
+      "end": "2026-12-06T12:45:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "CMI Check-In (Jaman Mahamud)",
+      "start": "2026-12-06T12:45:00-05:00",
+      "end": "2026-12-06T13:00:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "Environmental Microbiology: near-final term paper draft",
+      "start": "2026-12-06T13:15:00-05:00",
+      "end": "2026-12-06T15:45:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "Art Humanities: finish final project",
+      "start": "2026-12-06T16:00:00-05:00",
+      "end": "2026-12-06T17:45:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "CMI Check-In (Zaira Ebdane)",
+      "start": "2026-12-06T18:00:00-05:00",
+      "end": "2026-12-06T18:15:00-05:00",
+      "allDay": false,
+      "location": null
+    },
+    {
+      "title": "MyoLink: prepare competition submission",
+      "start": "2026-12-06T18:20:00-05:00",
+      "end": "2026-12-06T18:55:00-05:00",
       "allDay": false,
       "location": null
     }
